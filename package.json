@@ -38,12 +38,12 @@
         "jquery": "^3.5.0"
     },
     "devDependencies": {
-        "eslint": "^6.8.0",
-        "eslint-config-hive": "^0.2.2",
+        "eslint": "^9.39.2",
+        "eslint-config-hive": "^0.7.1",
         "mocha": "^7.1.1",
-        "npm-check-updates": "^4.1.2",
+        "npm-check-updates": "^23.1.0",
         "prettier": "^2.0.4",
-        "prettier-config-hive": "^0.1.7",
+        "prettier-config-hive": "^0.1.8",
         "sort-package-json": "^1.41.0"
     }
 }
